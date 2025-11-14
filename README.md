@@ -20,7 +20,8 @@ Layanan ini:
 
 ```bash
 mvn clean test
-mvn quarkus:dev
+mvn quarkus:dev 
+mvn quarkus:dev -Dquarkus.enforceBuildGoal=false
 
 Endpoint KAFKA
 http://localhost:9092
